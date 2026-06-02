@@ -1,0 +1,11 @@
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Yerel veri tabanı (Arkadaşlarında sıfırdan oluşmalı)
+dev.db
+
+# Sanal ortam klasörleri (eğer varsa)
+.venv/
+venv/
+ENV/
