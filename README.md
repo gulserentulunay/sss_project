@@ -9,7 +9,7 @@
 **Ekip:**
 - Gülseren Tulunay — 202213211035
 - İrem Türk — 202213211001
-- Latif Polat — 202213211020
+
 
 ---
 
